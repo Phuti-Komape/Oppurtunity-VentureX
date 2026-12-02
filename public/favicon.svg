@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <circle cx="50" cy="50" r="48" fill="#09090b" stroke="#F59E0B" stroke-width="2.5"/>
+  <defs>
+    <linearGradient id="ovxGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <!-- Sleek Stylized OVX Monogram -->
+  <!-- O: Smooth circle ring -->
+  <circle cx="28" cy="50" r="14" stroke="url(#ovxGold)" stroke-width="4.5" fill="none"/>
+  <!-- V: Dynamic angled Chevron -->
+  <path d="M 44 38 L 52 64 L 60 38" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- X: Forward-moving crossing vectors -->
+  <path d="M 66 38 L 84 64" stroke="url(#ovxGold)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 84 38 L 66 64" stroke="url(#ovxGold)" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- High-tech accent dot -->
+  <circle cx="52" cy="34" r="2.5" fill="#F59E0B"/>
+</svg>
